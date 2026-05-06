@@ -23,14 +23,14 @@ public class NewMatchService {
 
         Transaction tx = null;
 
+        checkName(player1Name);
+        checkName(player2Name);
+
+        String correctionNamePlayer1 = normalizeName(player1Name);
+        String correctionNamePlayer2 = normalizeName(player2Name);
+
         try {
             tx = sessionFactory.getCurrentSession().beginTransaction();
-
-            checkName(player1Name);
-            checkName(player2Name);
-
-            String correctionNamePlayer1 = normalizeName(player1Name);
-            String correctionNamePlayer2 = normalizeName(player2Name);
 
             if (correctionNamePlayer1.equals(correctionNamePlayer2)) {
                 throw new BadRequestException("Игрок не может играть сам с собой");

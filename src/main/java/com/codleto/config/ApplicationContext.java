@@ -2,7 +2,6 @@ package com.codleto.config;
 
 import com.codleto.dao.MatchRepository;
 import com.codleto.dao.PlayerRepository;
-import codleto.service.*;
 
 import com.codleto.service.*;
 import com.codleto.util.HibernateUtil;
