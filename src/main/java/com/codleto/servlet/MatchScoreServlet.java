@@ -58,7 +58,7 @@ public class MatchScoreServlet extends HttpServlet {
             MatchScore match = ongoingMatchesService.getMatches(uuid);
 
             if (match == null) {
-                resp.sendError(HttpServletResponse.SC_NOT_FOUND, "Матч не найден");
+                resp.sendRedirect(req.getContextPath() + "/matches");
                 return;
             }
 

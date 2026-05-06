@@ -29,12 +29,12 @@ public class NewMatchService {
         String correctionNamePlayer1 = normalizeName(player1Name);
         String correctionNamePlayer2 = normalizeName(player2Name);
 
+        if (correctionNamePlayer1.equals(correctionNamePlayer2)) {
+            throw new BadRequestException("Игрок не может играть сам с собой");
+        }
+
         try {
             tx = sessionFactory.getCurrentSession().beginTransaction();
-
-            if (correctionNamePlayer1.equals(correctionNamePlayer2)) {
-                throw new BadRequestException("Игрок не может играть сам с собой");
-            }
 
             Player player1 = getOrCreate(correctionNamePlayer1);
             Player player2 = getOrCreate(correctionNamePlayer2);
