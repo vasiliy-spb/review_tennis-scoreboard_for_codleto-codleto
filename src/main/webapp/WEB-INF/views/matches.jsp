@@ -71,6 +71,7 @@
         </table>
 
         <div class="pagination">
+            <!-- Цикл от 1 до totalPages отображает сразу все существующие страницы. Лучше сделать окно пагинации ограниченным текущей страницей +-2 вокруг неё -->
             <c:forEach begin="1" end="${matchesPage.totalPages}" var="pageNumber">
                 <a class="num-page ${pageNumber == matchesPage.currentPage ? 'current' : ''}"
                    href="${pageContext.request.contextPath}/matches?page=${pageNumber}&filter_by_player_name=${matchesPage.filterByName}">

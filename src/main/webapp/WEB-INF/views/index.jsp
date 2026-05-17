@@ -10,6 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
 
+    <!-- Комментарии, не несущие важной смысловой нагрузки лучше удалять перед коммитом -->
     <!-- ВАЖНО -->
     <link rel="stylesheet" href="${pageContext.request.contextPath}/css/style.css">
     <script src="${pageContext.request.contextPath}/js/app.js" defer></script>
@@ -37,6 +38,7 @@
         <h1>Welcome to Tennis Scoreboard</h1>
         <p>Manage your tennis matches, record results, and track rankings</p>
 
+        <!-- Комментарии, не несущие важной смысловой нагрузки лучше удалять перед коммитом -->
         <!-- Картинка через CSS -->
         <div class="welcome-image"></div>
 

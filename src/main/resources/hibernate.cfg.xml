@@ -7,9 +7,13 @@
     <property name="hibernate.connection.url">jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1</property>
     <property name="hibernate.connection.driver_class">org.h2.Driver</property>
     <property name="hibernate.dialect">org.hibernate.dialect.H2Dialect</property>
+
+    <!-- Данные об имени пользователя и пароле не должны попадать в github -->
     <property name="hibernate.connection.username">sa</property>
     <property name="hibernate.connection.password"/>
 
+    <!-- Для подсветки синтаксиса можно добавить: -->
+<!--        <property name="hibernate.highlight_sql">true</property>-->
     <property name="hibernate.show_sql">true</property>
     <property name="hibernate.format_sql">true</property>
 

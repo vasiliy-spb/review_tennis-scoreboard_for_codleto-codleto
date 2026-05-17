@@ -10,12 +10,19 @@ import org.hibernate.SessionFactory;
 
 public final class ApplicationContext {
 
+    // Все зависимости создаются и хранятся как конкретные классы (`NewMatchService`, `PlayerRepository`), а не как интерфейсы.
+        // Это нарушение Принципа инверсии зависимостей (DIP).
+        // Если будет нужно поменять реализацию, придётся изменять код `ApplicationContext`.
+        // Если бы использовались интерфейсы, можно было бы просто подставить другую реализацию этого интерфейса в одном месте,
+        // не затрагивая зависимые от него классы.
+
     private ApplicationContext() {}
 
     private static final SessionFactory sessionFactory = HibernateUtil.getSessionFactory();
 
     private static final PlayerRepository playerRepository = new PlayerRepository(sessionFactory);
 
+    // Класс `OngoingMatchesService` тоже лучше создавать через `new OngoingMatchesService()`.
     private static final OngoingMatchesService ongoingMatchesService = OngoingMatchesService.getInstance();
 
     private static final MatchRepository matchRepository = new MatchRepository(sessionFactory);

@@ -11,6 +11,11 @@ import static org.junit.jupiter.api.Assertions.*;
 
 public class MatchScoreCalculationServiceTest {
 
+    // Логику начисления очков должно быть возможным тестировать без участия JPA Entity.
+        // Это исправится после рефакторинга классов моделей.
+
+    // После проведения декомпозиции и рефакторинга доменных моделей, также следует изменить тесты для этой части логики.
+
     private MatchScoreCalculationService service;
     private Player player1;
     private Player player2;

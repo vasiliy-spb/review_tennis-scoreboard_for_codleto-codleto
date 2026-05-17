@@ -12,6 +12,7 @@
         <maven.compiler.source>21</maven.compiler.source>
         <maven.compiler.target>21</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <!-- Версии зависимостей (особенно повторяющиеся) тоже лучше вынести в properties -->
     </properties>
 
     <packaging>war</packaging>
@@ -37,6 +38,7 @@
             <scope>runtime</scope>
         </dependency>
 
+        <!-- Комментарии, не несущие важной смысловой нагрузки лучше удалять перед коммитом -->
         <!-- JUnit 5 -->
         <dependency>
             <groupId>org.junit.jupiter</groupId>
@@ -45,6 +47,7 @@
             <scope>test</scope>
         </dependency>
 
+        <!-- Комментарии, не несущие важной смысловой нагрузки лучше удалять перед коммитом -->
         <!-- Lombok -->
         <dependency>
             <groupId>org.projectlombok</groupId>
